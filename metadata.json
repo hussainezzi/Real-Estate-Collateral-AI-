@@ -1,0 +1,5 @@
+{
+  "name": "AI Real Estate Collateral Generator",
+  "description": "An application for real estate agents to quickly create property marketing collateral using generative AI for text and image generation. Agents can upload photos, add keywords, and the AI will enhance photos, generate captions, create virtually staged images, and write compelling property descriptions.",
+  "requestFramePermissions": []
+}
